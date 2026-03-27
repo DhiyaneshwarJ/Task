@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- <script>
+    let numbers = [101, 75, 57, 93, 25]; 
+    let max = numbers[0];
+
+for (let i = 1; i < numbers.length; i++) {
+    if (numbers[i] > max) {
+        max = numbers[i];
+    }
+}
+
+console.log("Maximum number is:", max);
+    
+    </script> -->
+
+    <script>
+
+let numbers = [10, 99, 97, 98, 25];
+let max = numbers[0]; 
+let second = numbers[0];
+for (let i = 1; i < numbers.length; i++) 
+{
+    if (numbers[i] > max) {    
+        second = max;
+        max = numbers[i];
+    }
+    console.log("The largest number is:",max );
+   elseif(numbers[i]>second)
+    {
+         second = numbers[i];
+    }
+}
+console.log("second largest number is:",second);
+    </script>
+</body>
+</html>
